@@ -27,6 +27,6 @@ advent-of-cyber-2026/
 └── 📄 README.md
 ```
 
-**Crafted with ☕ and a passion for learning by [Your GitHub Username](https://github.com/your-username)**
+**Crafted with ☕ and a passion for learning by [Your GitHub Username](https://github.com/markomarn/)**
 
 *Don't forget to give a ⭐ (Star) if you find this documentation helpful!*

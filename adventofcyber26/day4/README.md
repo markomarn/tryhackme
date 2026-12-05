@@ -1,4 +1,5 @@
-# 🎄 Day 04: Linux Fundamentals & Service Triage — The Forgotten Server
+# 🎄 Day 04: Linux Fundamentals & Service Triage — /home Alone
+
 
 ## 📋 Overview
 * **Room / Challenge:** Advent of Cyber 2026 - Day 4
